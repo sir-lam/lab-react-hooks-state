@@ -1,3 +1,29 @@
-/* TODO (optional): Define styles for dark mode */
+.app {
+  min-height: 100vh;
+  padding: 1.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
 
-/* TODO (optional): Ensure text and background colors adjust for dark mode */
+.light {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.dark {
+  background-color: #1a1a1a;
+  color: #f2f2f2;
+}
+
+.toggle {
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.filter {
+  margin-bottom: 1rem;
+}

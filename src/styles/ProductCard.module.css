@@ -1,5 +1,25 @@
-/* TODO (optional): Style the product card container */
+.card {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0.75rem 0;
+  max-width: 320px;
+}
 
-/* TODO (optional): Add special styling for out-of-stock products */
+.outOfStock {
+  opacity: 0.6;
+  border-style: dashed;
+}
 
-/* TODO (optional): Style the add/remove button */
+.button {
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #2e7d32;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #1b5e20;
+}
